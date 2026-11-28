@@ -216,7 +216,7 @@ streamlit run app.py
 
 **P. Renuka**
 
-**Data Science Intern | AIonOS India Private Limited**
+**Data Science Intern | AionOS India Private Limited**
 
 B.Tech in Computer Science and Engineering
 
